@@ -3,6 +3,8 @@ W poszukiwaniu tradycji
 
 _**W poszukiwaniu tradycji. Dwa dwudziestolecia pozarządowych inspiracji (wersja on-line)**_
 
+## [[Zamiast wstępu]]
+
 ## [[Preludium – Komitety Obywatelskie]]
 
 Przypomnienie; * O roku ów... 1914; * Powstanie komitetów - władza dla organizacji; * Rodzaje komitetów; * Zależność od władzy; * Kwestie narodowościowe i ideologiczne; * Porządek publiczny; * Działalność gospodarcza; * Działalność charytatywna; * Działaność edukacyjno-kulturalna; * Centralny Komitet Obywatelski; * Komitet Obywatelski miasta Warszawy; * Fenomen komitetów;
