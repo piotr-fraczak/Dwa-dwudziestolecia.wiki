@@ -1,4 +1,4 @@
-W poszukiwaniu tradycji
+Spis treści
 =========================
 
 _**W poszukiwaniu tradycji. Dwa dwudziestolecia pozarządowych inspiracji (wersja on-line)**_
