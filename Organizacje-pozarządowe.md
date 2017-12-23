@@ -1,4 +1,4 @@
-# Organizacje pozarządowe
+
 # czyli życie w świecie instytucji
 
 _Społeczeństwo obywatelskie składa się „z aktywnych obywateli i tworzonych_
