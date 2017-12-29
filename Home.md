@@ -25,3 +25,4 @@ Obywatelskie budowanie państwa; * Hrabia na czele rady robotniczej; * Rady ludo
 
 Odzyskać historię, * Odzyskać własność społeczną, * Budować samoświadomość; 
 
+[[notatki]]
