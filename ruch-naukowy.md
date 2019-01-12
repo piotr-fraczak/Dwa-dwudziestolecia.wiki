@@ -8,7 +8,7 @@ Jak udowadnia Sowa w swoim “Wstępie do socjologicznej teorii zrzeszeń” nau
 
 Oczywiście takich organizacji było bardzo dużo i były bardzo różnorodne, a ich nazwy tylko w niewielkim stopniu oddają różnice, a czasem mogą wprowadzać w błąd. Warto więc zwrócić uwagę na kilka rozróżnień, które przydatne będą w prezentacji historii towarzystw i instytucji naukowych. Mamy wiec przede wszystkim:
 
-##Towarzystwa przyjaciół nauk i towarzystwa naukowe
+## Towarzystwa przyjaciół nauk i towarzystwa naukowe
 
 Nie jest bowiem dziełem przypadku fakt, że kontynująca tradycje TPN organizacja przyjęła miano Warszawskiego Towarzystwa Naukowego. Tak próbowano odróżnić te organizacje, w których gromadzili się obok naukowców ich sympatycy (czasem mecenasi), od tych które były organizacjami czysto naukowymi. Ale np. Towarzystwo Naukowe w Toruniu - jak twierdzi Kociszewski - było  “w pierwszych latach bardziej towarzystwem miłośników nauki, niż towarzystwem naukowym” [Kociszewski 2001 s. 74].
 
@@ -25,9 +25,8 @@ Kolejnym problemem jest tworzenie różnorodnych instytucji (fundacji, kas, zak�
 
 ## Historia ruchu naukowego 
 
+Powstanie w zaborze pruskim w 1800 [[Towarzystwo Przyjaciół Nauk|Towarzystwa Przyjaciół Nauk]] 
 
-
-### Księstwo Warszawskie i Królestwo Polskie
 Jeszcze w epoce przed powstaniem listopadowym, w Królestwie Polskim, powstają równolegle do działalności TPN, też pierwsze próby powoływania bardziej lokalnych inicjatyw. I tak:
 
 w 1809 roku Hugo Kołłątaj ponownie (pierwotnie za czasów Komisji Edukacji Narodowej) podejmuje działania na rzecz powstania towarzystwa naukowego w Krakowie. Ostatecznie Towarzystwo Naukowe Uniwersytetu Krakowskiego konstytuuje się dopiero w 1815 roku po odłączeniu Rzeczypospolitej Krakowskiej od Królestwa Polskiego.
