@@ -8,12 +8,9 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 [[Zabór pruski]]
 
-
 [[Zabór rosyjski]]
 
-
 [[Zabór austriacki]]
-
 
 ## Ruchy modernistyczne
 
@@ -25,7 +22,20 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 [[ruch dobroczynności]]
 
-==Ruchy emancypacyjne==
+## Ruchy emancypacyjne
+
+[[Ruch narodowy]]
+
+[[Ruch trzeźwościowy]]
+
+[[Ruchy chłopskie]]
+
+[[Ruchy robotnicze]]
+
+[[Ruchy kobiece]]
+
+[[Ruchy młodzieżowe]]
+
 
 ==Społeczeństwo polskie w 1914==
 
