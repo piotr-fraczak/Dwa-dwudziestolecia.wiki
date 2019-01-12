@@ -25,7 +25,7 @@ Kolejnym problemem jest tworzenie różnorodnych instytucji (fundacji, kas, zak�
 
 ## Historia ruchu naukowego 
 
-Powstanie w zaborze pruskim w 1800 [[Towarzystwo Przyjaciół Nauk|Towarzystwa Przyjaciół Nauk]] 
+Powstanie w zaborze pruskim w 1800 [[Towarzystwo Przyjaciół Nauk|Towarzystwa Przyjaciół Nauk]] stworzyło instytucje, która - z złożenia - miała pełnić analogiczną funkcję do Akademii Naukowych. W istocie pełniła ona ważną funkcję zarówno w okresie zaboru pruskiego (umacnianie tożsamości narodowej, rozwijanie języka polskiego i polskiego piśmiennictwa oraz inicjowanie badań naukowych - tworzenie środowiska naukowego). Stała się ona wzorem i punktem odniesienia do wielu innych inicjatyw, w tym przede wszystkim dla inicjatyw naukowych. 
 
 Jeszcze w epoce przed powstaniem listopadowym, w Królestwie Polskim, powstają równolegle do działalności TPN, też pierwsze próby powoływania bardziej lokalnych inicjatyw. I tak:
 
@@ -34,18 +34,16 @@ w 1809 roku Hugo Kołłątaj ponownie (pierwotnie za czasów Komisji Edukacji Na
 w 1818 powstaje Towarzystwo Przyjaciół Nauk w Lublinie w oparciu o Lubelską Szkołę Wojewódzką,
 
 w 1820 r. w oparciu o Szkołę Wojewódzką Płocką powstaje Towarzystwo Naukowe Płockie, które podjęło – co było niewątpliwie nowością – działania wyraźne nakierowane na problematykę regionalną. Jednak mimo dużego zapału i wielu podjętych inicjatyw, Towarzystwo, przy braku szerszego poparcia społecznego, zaprzestało działalności gdzieś w 1827 r.
-W pewnym stopniu role Towarzystw pełniły uniwersytety np. Wileński.
 
-### Po powstaniu listopadowym
-Rolę towarzystw naukowych pełnią w tym czasie na terenach poza Królestwem
+W tym czasie role Towarzystwa naukowego pełnił uniwersytet Wileński. I tak powstałe w Wilnie Towarzystwo Doskonalącej się Młodzi w Naukach i Umiejętnościach, wzorując się na Warszawskim Towarzystwie Przyjaciół Nauk pierwotnie nazywało się Towarzystwem Nauk i Umiejętności. Dopiero interwencja rektora Uniwersytetu który podkreślał różnicę "między autentycznym towarzystwem naukowym, jakim był Uniwersytet w swym gronie profesorskim, a stowarzyszeniem młodzieży, przygotowującej się dopiero do stanowisk naukowych" [Kamiński 1963 s. 29] doprowadziła do zmiany nazwy. 
 
-Zakład Narodowy imienia Ossolińskich. 1817 (Galicja)
-Biblioteka Kurnicka 1826 (zabór pruski)
+Niezależny, ale legalny lub przynajmniej jawny, ruch naukowy i samokształceniowy wśród młodzieży polskiej (model towarzystwa naukowego - por. Kamiński 1971 s. 109) zostaje uznany za niebezpieczny i w latach 20 XIX wieku rozbity [więcej w rozdziale ruch młodzieżowy]. 
 
-Ważną rolę dla kontynuowania nauki miały również różnego typu inicjatywy, już to specjalistyczne (w Warszawie i w Wilnie przetrwały towarzystwa lekarskie), już to, które bezpośrednio z nauka związku mieć nie musiały. W Prusach działalność naukową prowadzono w oparciu o działania gospodarcze (Kasyno Gostyńskie 1835-1846), kulturalne (Towarzystwo Zbieraczy Starożytności Krajowych 1840-1846) czy edukacyjne (powstałe w 1843 Towarzystwo Pomocy Naukowej).
+Po powstaniu listopadowym szanse na rozwój jawnej działalności są niewielkie. Ośrodkiem częściowej wolności było Wolne Miasto Kraków z Uniwersytetem Krakowskim i działającym przy nim Towarzystwie Naukowym Uniwersytetu Krakowskiego, które działało nawet po przyłączeniu w 1846 Wolnego Miasta Krakowa do Austrii. Ważną rolę dla kontynuowania nauki miały również różnego typu inicjatywy, już to specjalistyczne (w Warszawie i w Wilnie przetrwały towarzystwa lekarskie), już to, które bezpośrednio z nauka związku mieć nie musiały. W Prusach działalność naukową prowadzono w oparciu o działania gospodarcze (Kasyno Gostyńskie 1835-1846), kulturalne (Towarzystwo Zbieraczy Starożytności Krajowych 1840-1846) czy edukacyjne (powstałe w 1843 Towarzystwo Pomocy Naukowej). 
 
-## II połowa XIX wieku
-Ostatecznie pod koniec XIX wieku odradza się polski ruch naukowy:
+Ośrodkami naukowymi na terenach poza Królestwem pełnią inicjatywy indywidualne -  w Galicji Zakład Narodowy imienia Ossolińskich (1817), czy w poznańskiem Biblioteka Kurnicka (1826). 
+
+W końcu w drugiej połowie XIX wieku odradza się polski ruch naukowy:
 
 W zaborze pruskim
 
@@ -55,20 +53,12 @@ od 1875 roku Towarzystwo Naukowe w Toruniu, a
 
 w 1892 w utworzono w Katowicach Towarzystwo Przyjaciół Nauk na Śląsku.
 
-W Galicji
-Po przyłączeniu w 1846 Wolnego Miasta Krakowa do Austrii, przy Uniwersytecie Krakowskim działało nadal Towarzystwo Naukowe Uniwersytetu Krakowskiego Jednak w r. 1852, po wejściu ustawy O Stowarzyszeniach, gdy „wszystkie Towarzystwa obowiązane były złożyć swoje statuta i oczekiwać potwierdzenia rządowego” zawiesiło działalność by reaktywować się w 1856 jako Cesarsko-Królewskie Towarzystwo Naukowe Krakowskie, by w 1872 zostało przekształcone w Akademię Umiejętności. Jak to stwierdził Józef Majer “praca, acz bez rozgłosu, prowadzona jednak z poświeceniem i wytrwale, zyskując coraz więcej uznania, doprowadziła wreszcie do tego, czego naród od wieku pożądał, czego nieraz był bliski, czego jednak niepomyślne koleje osięgnąć mu nie dozwoliły; doprowadziła do Akademii umiejętności, owej pierwszej i dotąd jedynej na całym obszarze ziem polskich tego rodzaju Instytucyi".
-
+W Galicji Towarzystwo Naukowe Uniwersytetu Krakowskiego w r. 1852, po wejściu ustawy o Stowarzyszeniach, gdy „wszystkie Towarzystwa obowiązane były złożyć swoje statuta i oczekiwać potwierdzenia rządowego” zawiesiło działalność by reaktywować się w 1856 jako Cesarsko-Królewskie Towarzystwo Naukowe Krakowskie, by w 1872 zostać przekształcone w Akademię Umiejętności. Jak to stwierdził Józef Majer “praca, acz bez rozgłosu, prowadzona jednak z poświeceniem i wytrwale, zyskując coraz więcej uznania, doprowadziła wreszcie do tego, czego naród od wieku pożądał, czego nieraz był bliski, czego jednak niepomyślne koleje osięgnąć mu nie dozwoliły; doprowadziła do Akademii umiejętności, owej pierwszej i dotąd jedynej na całym obszarze ziem polskich tego rodzaju Instytucyi". 
 
 W Galicji Wschodniej w 1901 utworzono we Lwowie Towarzystwo dla Popierania Nauki Polskiej, a w 1909 Towarzystwo Przyjaciół Nauk w Przemyślu.
 
-W Królestwie
-Po powstaniu listopadowym pierwsze inicjatywy naukowe nie mogły przyjmować form zbliżonych do rozwiązanego Towarzystwa Przyjaciół Nauk, ale podejmowano inicjatywy typu:
+W Królestwie na chwilę przed powstaniem styczniowym powstało Towarzystwo Rolnicze i działały kółka w Szkole Głównej Warszawskiej {????} i dopiero po represjach popowstaniowych mogły powstawać namiastki organizacji naukowych typu Muzeum Przemysłu i Rolnictwa (1875) czy Kasy im. Mianowskiego (1881)
 
-Muzeum Przemysłu i Rolnictwa 1875
-Kasa im. Mianowskiego 1881
+W czasie odwilży wywołanej rewolucją 1905 roku odtworzyło się Towarzystwo Naukowe Płockie (1905) a także powstały Towarzystwo Naukowe Warszawskie (1907), odwołujące się wprost tradycji Towarzystwa Przyjaciół Nauk. 
 
-W czasie odwilży wywołanej rewolucją 1905 roku.
-
-w 1905 odtworzyło się Towarzystwo Naukowe Płockie
-w 1907 powstało Towarzystwo Naukowe Warszawskie
-w 1907 roku powstało Towarzystwo Przyjaciół Nauk w Wilnie
+Na ziemiach zabranych w 1907 roku powstało też Towarzystwo Przyjaciół Nauk w Wilnie
