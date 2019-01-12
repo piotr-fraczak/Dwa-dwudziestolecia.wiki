@@ -45,13 +45,7 @@ Ośrodkami naukowymi na terenach poza Królestwem pełnią inicjatywy indywidual
 
 W końcu w drugiej połowie XIX wieku odradza się polski ruch naukowy:
 
-W zaborze pruskim
-
-od 1857 działa Poznańskie Towarzystwo Przyjaciół Nauk mające “przykładać się do rozszerzania nauk i umiejętności w polskim języku”),
-
-od 1875 roku Towarzystwo Naukowe w Toruniu, a
-
-w 1892 w utworzono w Katowicach Towarzystwo Przyjaciół Nauk na Śląsku.
+W zaborze pruskim od 1857 działa Poznańskie Towarzystwo Przyjaciół Nauk mające “przykładać się do rozszerzania nauk i umiejętności w polskim języku”), od 1875 roku Towarzystwo Naukowe w Toruniu, a w 1892 w utworzono w Katowicach Towarzystwo Przyjaciół Nauk na Śląsku.
 
 W Galicji Towarzystwo Naukowe Uniwersytetu Krakowskiego w r. 1852, po wejściu ustawy o Stowarzyszeniach, gdy „wszystkie Towarzystwa obowiązane były złożyć swoje statuta i oczekiwać potwierdzenia rządowego” zawiesiło działalność by reaktywować się w 1856 jako Cesarsko-Królewskie Towarzystwo Naukowe Krakowskie, by w 1872 zostać przekształcone w Akademię Umiejętności. Jak to stwierdził Józef Majer “praca, acz bez rozgłosu, prowadzona jednak z poświeceniem i wytrwale, zyskując coraz więcej uznania, doprowadziła wreszcie do tego, czego naród od wieku pożądał, czego nieraz był bliski, czego jednak niepomyślne koleje osięgnąć mu nie dozwoliły; doprowadziła do Akademii umiejętności, owej pierwszej i dotąd jedynej na całym obszarze ziem polskich tego rodzaju Instytucyi". 
 
@@ -62,3 +56,15 @@ W Królestwie na chwilę przed powstaniem styczniowym powstało Towarzystwo Roln
 W czasie odwilży wywołanej rewolucją 1905 roku odtworzyło się Towarzystwo Naukowe Płockie (1905) a także powstały Towarzystwo Naukowe Warszawskie (1907), odwołujące się wprost tradycji Towarzystwa Przyjaciół Nauk. 
 
 Na ziemiach zabranych w 1907 roku powstało też Towarzystwo Przyjaciół Nauk w Wilnie
+
+==Historia organizacji specjalistyczne==
+
+Historia naukowych organizacji specjalistycznych jest pewnie równie ciekawa jak i ogólnych (których funkcje czasem jak widzieliśmy pełniły) jest znacznie trudniejsza do opowiedzenia. Spróbujemy się jej przyjrzeć na przykładach
+
+[[Historia towarzystw związanych z medycyną]]
+
+[[Historia towarzystw związanych z techniką]]
+
+[[Historia towarzystw związanych z prawem]]
+
+Inne nauki ?? pedagogika, psychologia, ekonomia, 
