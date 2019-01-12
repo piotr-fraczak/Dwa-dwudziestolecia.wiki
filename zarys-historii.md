@@ -11,14 +11,8 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 [[Zabór rosyjski]]
 
-#### Królestwo Polskie
 
 [[Zabór austriacki]]
-
-#### Rzeczypospolita Krakowska 
-
-#### Księstwo Cieszyńskie
-
 
 
 ## Ruchy modernistyczne
@@ -26,6 +20,10 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 [[początki organizacji]]
 
 [[ruch naukowy]]
+
+[[ruch oświatowy]]
+
+[[ruch dobroczynności]]
 
 ==Ruchy emancypacyjne==
 
