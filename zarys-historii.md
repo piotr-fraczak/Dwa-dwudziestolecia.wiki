@@ -4,13 +4,28 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 [[Wstęp]]
 
-==Ruchy samoorganizacji==
+## Różne historie
+
+[[Zabór pruski]]
+
+
+[[Zabór rosyjski]]
+
+#### Królestwo Polskie
+
+[[Zabór austriacki]]
+
+#### Rzeczypospolita Krakowska 
+
+#### Księstwo Cieszyńskie
+
+
+
+## Ruchy modernistyczne
 
 [[początki organizacji]]
 
 [[ruch naukowy]]
-
-==Ruchy modernistyczne==
 
 ==Ruchy emancypacyjne==
 
