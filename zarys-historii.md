@@ -36,8 +36,9 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 [[Ruchy młodzieżowe]]
 
+[[Zakończenie]]
 
-==Społeczeństwo polskie w 1914==
+
 
 
 
