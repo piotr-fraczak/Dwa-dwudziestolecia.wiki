@@ -1,4 +1,4 @@
-
+Działalność społeczna w Polsce nie ma właściwie swojej historii, a w kazdym razie nie istnieje ona w świadomości społecznej. 
 ==o zależności od szlaku==
 
 przeszłość jest ważnym elementem tworzącej sie przyszłosci
