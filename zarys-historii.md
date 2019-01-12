@@ -6,6 +6,10 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 ==Ruchy samoorganizacji==
 
+[[początki organizacji]]
+
+[[ruch naukowy]]
+
 ==Ruchy modernistyczne==
 
 ==Ruchy emancypacyjne==
