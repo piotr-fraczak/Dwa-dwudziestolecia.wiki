@@ -6,11 +6,8 @@ zarys historii organizacji społecznych XIX i początku XX wieku
 
 ## Różne historie
 
-[[Zabór pruski]]
+[[Historia zrzeszania się]]
 
-[[Zabór rosyjski]]
-
-[[Zabór austriacki]]
 
 ## Ruchy modernistyczne
 
