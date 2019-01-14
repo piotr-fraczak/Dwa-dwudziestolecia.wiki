@@ -47,7 +47,8 @@ Daniela Grinberga „walcząc o równouprawnienie religijne, wykorzystywały wsz
 Wpływu na rozwój dzisiejszych organizacji dopatrywać się będziemy
 również w doświadczeniach związanych z prądami umysłowymi oświecenia (np. różnego rodzaju towarzystwa naukowe z jednej i loże wolnomularskie z drugiej strony), a ówczesne doświadczenia bractw czeladniczych wyprzedzały tworzące się stowarzyszenia robotnicze.
 
-Tworzenie się nowego społeczeństwa
+## Tworzenie się nowego społeczeństwa
+
 Niewątpliwie jednak za symboliczną cezurę oddzielającą „tradycje
 dawnej kultury wspólnotowej Europy” od „aktywnego społeczeństwa czasów dzisiejszych” możemy uznać rok 1789. Jak pisze Pankoke „Nowoczesne przejawy zaangażowania obywatelskiego mają swe korzenie w  epoce
 rewolucji europejskich (1789-1848)”. Jednak początki były trudne, a wprowadzany na przełomie wieków XVIII i XIX w krajach Europy zakaz stowarzyszania się – wynikający m.in. z niechęci przedstawicieli nowego ładu do
@@ -105,7 +106,9 @@ i  Frysztackiego – działacze natchnieni duchem rewolucji francuskiej, nowego 
 podkreśla Ewa Leś, „nie przeszkadza kontynuacji wielu tradycyjnych form
 działalności charytatywnej”. Nową jakość w  tej działalności w  Europie
 przypada na czas działania Międzynarodowego Stowarzyszenia Robotników (popularnie zwanego I Międzynarodówką).
-Ewolucja czy rewolucja
+
+## Ewolucja czy rewolucja
+
 Kwestia robotnicza zdominowała w Europie debatę na tematy społeczne. Trzeba tu wspomnieć o  dyskursie, który wyraźnie wpływał na
 ukształtowanie się różnych form samoorganizacji. Toczył sie w  rozmaitych środowiskach ideowych. Szczególnie gwałtownie przebiegał wśród
 socjalistów. Widoczne było to szczególnie w ramach I Międzynarodówki
@@ -153,12 +156,15 @@ pisze Grinberg „kładła zdecydowany nacisk na skuteczność działań kosztem
 i polityków nie gardzących alkoholem (...) nie gardziła jednak środkami
 fizycznego nacisku w postaci sfanatyzowanych działaczek, demolujących
 parasolkami wnętrza knajp, czy witryny sklepowe”.
-Przełom wieku
+
+## Przełom wieku
+
 Pod koniec XIX wieku proces napięcia pomiędzy społeczeństwem
 a  państwem osiągnął znaczną kulminację. Po obu stronach oceanu
 z rąk zdesperowanych anarchistów giną głowy państw. Walka między
 światem pracy i kapitału nasila się i często przyjmuje formę krwawych
 starć. Jednak świadomość roli, jaką mogą odgrywać zorganizowani obywatele, nawet jeśli się ich traktuje jako motłoch, jest coraz większa.
+
 Władza poddana jest coraz większej społecznej kontroli i naciskom.
 W Ameryce, gdzie ruch socjalistyczny nigdy nie zdominował życia
 społecznego była to „era progresywizmu” czyli szerokiego i różnorodnego ruchu obywatelskiego przełomu XIX i XX wieku na rzecz poddania
@@ -169,6 +175,7 @@ samorząd, zwiększono wpływ wyborców zarówno na poziomie lokalnym
 jak i stanowym (inicjatywa ustawodawcza, referendum) bezpośredni wybór senatorów, poddano kontroli publicznej spółki kolejowe, ograniczono możliwość działalności trustów i monopoli. Charakterystyczne dla
 tamtego okresu są takie organizacje jak np. National Municipal League,
 mające na celu poprawę administracji miejskiej czy National Consumers’ Leaque, zajmująca się obroną konsumentów. Ruch progresywistyczny w dużej mierze sukces osiągał dzięki zmianie ustawodawstwa.
+
 I tak np. 1890 roku powstał Sherman Antitrust Act, a w 1914 Clayton
 Antitrust Act, które znacznie ograniczały praktyki monopolistyczne.
 W  1906 roku została uchwalona ustawa o  czystej żywności i  lekarstwach, która była zdaniem Aldony Jawłowskiej „jak na owe czasy radykalnym krokiem w kierunku ochrony konsumenta i wyprzedziła o wiele
@@ -186,7 +193,9 @@ tak beznadziejnego sceptycyzmu co do jakichkolwiek dobrych wyników”.
 Siła ruchu pokojowego była podobna do efektów konferencji w Hadze,
 więcej więc znaczyła w sferze gestów niż realnych działań. Nawet w Stanach Zjednoczonych duch imperialny zwyciężył a The American AntiImperialist League nie potrafiła zablokować aneksji Filipin. Z kolei ruch
 pokojowy nie potrafił zapobiec wybuchowi I wojny światowej, zaś międzynarodowy ruch robotniczy, który deklarował strajk powszechny w odpowiedzi na rozpoczęcie działań wojennych, również uległ dezintegracji.
-Państwo opiekuńcze czy totalitarne?
+
+## Państwo opiekuńcze czy totalitarne?
+
 Wbrew pozorom zwycięstwo rewolucji bolszewickiej, a  następnie rewolty faszystowskiej było efektem tego samego procesu, który
 pchnął państwa zachodnie w  kierunku państwa opiekuńczego. Co
 więcej, straszak nadchodzącej rewolucji był jednym z ważnych argumentów w  zwycięstwie socjalnych zabezpieczeń i  interwencjonizmu
@@ -219,8 +228,8 @@ jak i idei realnego socjalizmu (w Europie Środkowo-Wschodniej). Podobnie było 
 Leś „władze federalne zostały uprawnione do prowadzenia polityki
 społecznej”. 
 
-Rewolucja uczestnictwa – kryzys państwa
-opiekuńczego i państwa realnego socjalizmu
+## Rewolucja uczestnictwa – kryzys państwa opiekuńczego i państwa realnego socjalizmu
+
 Ożywienie aktywności obywatelskiej w końcu lat 60. to zarówno wynik szczytu powojennej prosperity, aktywność nowego pokolenia wychowanego po wojnie, jak i zaktywizowania się grup społecznych np. przeciw dyskryminacji rasowej – w tym działalność Martina Luthera Kinga,
 przeciw wojnie w Wietnamie, itp. Rozruchy młodzieżowe, kontrkultura,
 bunt studentów w 1968 roku w wielu częściach świata, w tym i – choć
