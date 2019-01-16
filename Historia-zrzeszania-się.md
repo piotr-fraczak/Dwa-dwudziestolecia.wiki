@@ -9,6 +9,12 @@ W zaborze pruskim, którego zasięg po trzecim zaborze obejmował również tere
 
 # Zabór pruski
 
+
+
+ustawa z 19/4 1908 w związku z §§ 21-79 a.b. G.B.)BGB (niem. Bürgerliches Gesetzbuch) – ogólnoniemiecki kodeks cywilny uchwalony w 1896, obowiązujący od 1 stycznia 1900. Zawiera zasadniczy zrąb przepisów niemieckiego prawa cywilnego.
+
+
+
 ## Księstwo Poznańskie
 
 ## Górny Śląsk
@@ -30,3 +36,21 @@ W zaborze pruskim, którego zasięg po trzecim zaborze obejmował również tere
 ## Wolne Miasto Kraków
 
 ## Księstwo Cieszyńskie
+
+
+Trzy zasadnicze systemy prawne 
+
+austria ustawa z 15/11/1967 znowelizowana polska ustawą z 3/4/1925
+niemiecka 
+rosyjska 
+- centralnych przepisy tymczasowe  z 17/31906 w redakcji nadanej im dekretem Naczelnikp Państwa z 3/1 1919 i ustawą z 3/12 1924
+-wschodnich rozp. Komisarza Generalnego Ziem Wschodnich z 25/9 1919
+
+
+odrębnie traktowano 
+partie okólnik*  min. spraw. Wewn. Wojciechowskiego (Dz.Urz. MSW ewn. Nr 7/1920 p.9 nr okóln. 51) „nie podlegają przymusowi legalizacyjnemu”
+* stowarzyszenia z zakresu opieki społecznej art. 22 ustawy z 16/8 1923 Dz.U. Nr 92 poz. 728 – poddając je ministerstwi (pracy i) opieki społecznej
+* zwiazki zawodowe
+* spółdzielnie
+* zrzeszenia akademickie  podlegające specjalnym przepisom ustawy o szkołach akademickich
+
