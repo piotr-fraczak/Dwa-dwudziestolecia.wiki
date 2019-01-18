@@ -18,10 +18,10 @@ A przecież to właśnie XIX wiek był okresem wielkiej dyskusji o kształt nowo
 
 A przecież nie było tak, że w XIX wiek społeczeństwo polskie wchodziło zupełnie niezorganizowane. Tradycyjne formy samoorganizacji - choć traciły swoje znaczenie - nie tylko istniały jeszcze, ale odgrywały ogromną rolę. 
 
-[[zakony]]
-[[bractwa]]
-[[cechy]]
-[[masoneria]]
+- [[zakony]]
+- [[bractwa]]
+- [[cechy]]
+- [[masoneria]]
 
 Tworzenie się prawa do zrzeszania się
 - ustawa o stowarzyszeniach
@@ -29,7 +29,8 @@ Tworzenie się prawa do zrzeszania się
 - prawo dla fundacji
 
 # O niepodległość – przede wszystkim czy przy okazji
-Tuż po trzecim rozbiorze tworzy się pierwsza organizacja na rzecz odzyskania niepodległości – lwowska Centralizacja (1795). W 1798 organizuje się w Warszawie Towarzystwo Republikantów Polskich. Od tej pory spiski mające na celu walkę o odzyskanie bytu państwowego pojawiają się co i rusz. Ten aspekt naszej historii jest stosunkowo dobrze opisany (i istnieje w świadomości potocznej) – pokrótce opiszemy je przy okazji emancypacji narodowej. Tu jednak stawiamy pytanie na ile rzeczywiście niepodległość była pierwszoplanowym celem działań społecznych. Można postawić kilka hipotez, które – jak to pewnie z historią bywa – mają w sobie każda trochę racji. 
+
+Tuż po trzecim rozbiorze tworzy się pierwsza organizacja na rzecz odzyskania niepodległości – lwowska Centralizacja (Zgromadzenie Centralne - 1795). W 1798 organizuje się w Warszawie Towarzystwo Republikantów Polskich. Od tej pory spiski mające na celu walkę o odzyskanie bytu państwowego pojawiają się co i rusz. Ten aspekt naszej historii jest stosunkowo dobrze opisany (i istnieje w świadomości potocznej) – pokrótce opiszemy je przy okazji emancypacji narodowej. Tu jednak stawiamy pytanie na ile rzeczywiście niepodległość była pierwszoplanowym celem działań społecznych. Można postawić kilka hipotez, które – jak to pewnie z historią bywa – mają w sobie każda trochę racji. 
 
 1. Niepodległość była główną osią napędową większości inicjatyw. Widać to wyraźnie po stronie inicjatyw organizowanych przez środowiska, które z natury rzeczy zazwyczaj stawały w obronie tradycyjnych wartości, porządku społecznego, władzy. Oczywiście wiele z takich środowisk szło na współpracę z zaborcami, ale Ci, którzy próbowali się organizować musieli z konieczności stosować metody, które w normalnych warunkach byłyby im obce. Spiski, organizawanie powstań, działa nielegalne... 
 
