@@ -12,7 +12,49 @@ Ponoć ok. 20% posłów Sejmu Wielkiego było masonami, a niewątpliwie ważną 
 
 Nie opowiadając się przy ocenie czy wolnomularstwo przyniosło raczej dobre skutki czy złe, czy było czymś istotnym czy mało znaczącym (przyczyną czy jednym ze skutków), musimy stwierdzić, że dla historii samoorganizacji formy masońskie miały swoje znaczenie niezależnie od tych ocen. Będziemy starali się to pokazać. 
 
-[[masoneria po 1800]]
+## Masoneria po 1800
+
+W Rosji Paweł I ukazem 1797, surowo zakazał masonerii (potwierdził to w 1801 , odżyła dopiero 1804 r. 
+
+w Galicyi od r. 1795.
+
+Pod rządem Prus na zasadzie ustawy masońskiej z 1783 r. działały loże podległe Lożom berlińskimi, w których działali też polscy masoni. Taką była
+" Zlot
+Y lichtarz", na wschodzie Warszawy, założona przez 06-
+cer6w pruskich 14 lut. 1797 r. pod mlotkiem majora pulku kira-
+syer6w Jerzego de Baudemer. W lat kilka potem loża ta {>racować
+poczęła także
+w polskim języku. Rozdzial ten dokonal się 21 stycz.1805
+
+d. 21 stycz. 1805 r. wolal pompatycznie brat mowca Orsetti:
+"Dzień, który po dwunastoletniej przerwie, otwiera nawowo prace
+mularskie w języku polskim, pamiętną kartę
+w historyi towarzy-
+stwa Btanowić powinien. Przypominamy sobie iż
+w tem miejscu
+dzielne światla mularskiego promienie rozgrzewaly ozięble, cuciły
+uśpione umysly.... Zbieg okoliczności rozprzęgl ten szanowny to-
+warzystwa naszego związek, rozdzielil braci, i
+z tego pięknego
+i wynio.s-lego gmachu rozrzucone tylko zostawi! cegly"' l. Podnosi!
+dalej zaslugi mistrza ka
+
+
+
+."Świątynia mądrości" na wschodzie Warszawy, erygowana
+25 maja, instalowana 30 września 1805 f. pod młotkiem Piotra
+Reich, exjenerala wojsk polskich, czlonka niegdyś loży wileńskiej:
+.Dobry pasterz". Oprócz nowych braci, znaleźli się
+w niej niedo-
+bitki lóż w
+. Wschodu polskiego
+z czas6w Stanislaw
+a kr6J
+
+
+22 marca
+1810 roku ukonstytuował się Wschód Narodowy
+
 
 
 
