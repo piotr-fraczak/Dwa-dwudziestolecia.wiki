@@ -2,6 +2,22 @@ Wiele osób, gdy usłyszy słowo wolnomularstwo lub masoneria usztywnia się i, 
 
 Istotą masonerii (samo traktowali się jako zakon) była idea kolejnych stopni wtajemniczenia. Za loże masońskie formalnie uważa się zrzeszenia posiadające dwie cechy charakterystyczne "Jedną z nich jest rodowód organizacyjny od Wielkiej Loży Anglii. Oznacza to, iż każde z tych zrzeszeń jako całość bądź wszystkie wchodzace w jego skład komórki organizacyjne powstały na podstawie dokumentów założycielskich wydanych przez Wielką Lożę Anglii lub przez organizacje założone na podstawie takich aktów prawnych. Drugą cechą jest specyficzna struktura organizacyjna - podstawową komórką organizacyjną jest >>loża symboliczna<<, zwana również >>lożą świętojańską<<. Złożona z członków posiadających jeden z trzech pierwszych stopni wtajemniczenia wolnomularskiego (uczeń, czeladnik, mistrz) odbywa swe posiedzenia  według określonego rytuału, właściwego dla przyjętego przez nią obrządku (rytu) wolnomularskiego" [Hass 1982 s. 13].
 
+
+Andrzej Niemojewski (1864-1921)  - postać tyle barwna co kontrowersyjna - pisał, że w tamtych czasach (przedrozbiorowych) wszyscy, którzy "w Polsce rzeczywiście „robią historję“ należą do Masonów. Wystarcza przejrzeć spisy nazwisk, aby się o tej prawdzie przekonać Zamiast dawnych, ciemnych a niekarnych „królewiątek“, mamy oświeconych i uznających dyscyplinę obywateli przodowników. Wolnomularstwo uczyło tej dyscypliny. Ono dało Polsce dwie podstawowe rzeczy, których jej brakowało: kulturę umysłową i zrzeszenie. Walka światłości z ciemnościami odbija się nawet w tytułach lóż, jak np. „Ciemności zwyciężone“, „Przesąd zwyciężony“ i t. d." [[Niemojewski 1906 s. 77]. 
+
+Z kolei jezuita Stanisław Załęski, zwalczający masonów (zresztą tymi samymi metodami, które pokazywał jako niesprawiedliwie używane dla deprecjonowania jezuitów - por. czy Jezuici zgubili Polskę?) wskazywał na specyfikę masonerii polskiej w rozdzialiku pt. "Masonia W Polsce mniej przewrotna ale zawsze szkodliwa": "Dwie okoliczności
+łagodziły jej szkodliwość; raz że trafiła na społeczeństwo polskie, rdzennie katolickie, z prześliczną przeszłością dziejową a nawskróś chrześcijańską; przyjęła się więc tylko na jego powierzchni, do mas nawet inteligencyi nie dotarła, czasu miała zbyt skąpo, wszystkiego razem zaledwo 20 lat, i prawie w zawiązkach rozwoju swego złamaną została nieszczęściami politycznemi i katolickim instynktem
+narodu. Powtóre, że z wyjątkiem stu najwyżej braci Masonów Polaków, wtajemniczonych do najwyższych stopni rytu szkockiego za granicą i z właściwą dążnością masonii dobrze obznajomionych, ogół masonii Polskiej należał do trzech niższych stopni symbolicznych, które nosząc na sobie cechę humanizmu, prawiąc wiele o miłości bliźniego, o rozumie i cnocie, zawracały chwilowo głowę, ale z właściwych tajemnic masonii adeptom swoim nic nie odkrywały, i dlatego nie demoralizowały tak bardzo" [Załęski 1889 s.49]. 
+
+Nie opowiadając się przy ocenie czy wolnomularstwo przyniosło raczej dobre skutki czy złe, czy było czymś istotnym czy mało znaczącym, musimy stwierdzić, że dla historii samoorganizacji formy masońskie miały swoje znaczenie niezależnie od tych ocen. Będziemy starali się to pokazać.  Masoneria była obecna w życiu społecznym Wydaje się jednak, że zarówno przecenianie, jak i niedocenianie    I nieraz będziemy przypominać, że ten czy inny działacz społeczny należał do 
+## Przypisy
+
+
+Stanisław Załęski O MASONII W POLSCE od roku 1742 do 1822 NA ŹRÓDŁACH WYŁĄCZNIE MASOŃSKICH Kraków 1889 https://www.sbc.org.pl/dlibra/show-content/publication/edition/926?id=926
+
+Hass
+Andrzej Niemojewski O masonerji i masonach. Szkic popularny Warszawa 1906 https://www.sbc.org.pl/dlibra/publication/1159/edition/1053/content?ref=desc
+
 ale oparta nie tyle na wiedzy danej co na
 
 Jedno jest pewne, że w historii Polski masoni odegrali w wielu wypadkach znaczącą i pozytywną rolę. Niewątpliwie taką rolę odegrała loża masońska w uchwaleniu Konstytucji 3 Maja i tworzeniu Zgromadzenia Przyjaciół Konstytucji Rządowej "Fiat Lux", choć marszałkiem koronnym Konfederacji Targowickiej był Stanisław Szczęsny Potocki, w latach 1784–1788 wielkim mistrzem Wielkiego Wschodu Polski. Niewątpliwie lista bohaterów narodowych, którzy należeli do masonerii jest długa i znacząca. Po upadku Rzeczypospolitej załamała się organizacyjnie i masoneria, choć przecież starzy masoni pozostali i wezmą udział w odbudowaniu struktur w pierwszej połowie XIX wieku. 
@@ -13,5 +29,3 @@ Czy także negatywną? Oczywiście. Czarny PR Zła sława Wiele organizacji zaJa
 
 Jak i masoni robili dobre i złe rzeczy,  Zwolennicy spiskowej teorii masonerii udowadniają "chytrość" ich strategii, że w konfliktach znajdujemy ich bo obu stronach (np. w rewolucji amerykańskiej)
 
-
-Andrzej Niemojewski - postać tyle barwna co kontrowersyjna - 
