@@ -15,50 +15,84 @@ Nie opowiadając się przy ocenie czy wolnomularstwo przyniosło raczej dobre sk
 ## Masoneria po 1800
 
 Niewątpliwie lista bohaterów narodowych, którzy należeli do masonerii jest długa i znacząca. Wielu i wiele z nich - jak książę Józef Poniatowski czy Aleksandra z Lubomirskich Potocka łączą masonerię z czasów stanisławowskich z tą po rozbiorach. 
+
 W Rosji Paweł I ukazem 1797, surowo zakazał masonerii (potwierdził to w 1801 , odżyła dopiero 1804 r. 
 
 w Galicyi od r. 1795.
 
-Pod rządem Prus na zasadzie ustawy masońskiej z 1783 r. działały loże podległe Lożom berlińskimi, w których działali też polscy masoni. Taką była
-" Zlot
-Y lichtarz", na wschodzie Warszawy, założona przez 06-
-cer6w pruskich 14 lut. 1797 r. pod mlotkiem majora pulku kira-
-syer6w Jerzego de Baudemer. W lat kilka potem loża ta {>racować
-poczęła także
-w polskim języku. Rozdzial ten dokonal się 21 stycz.1805
-
-d. 21 stycz. 1805 r. wolal pompatycznie brat mowca Orsetti:
-"Dzień, który po dwunastoletniej przerwie, otwiera nawowo prace
+Pod rządem Prus na zasadzie ustawy masońskiej z 1783 r. działały na terenie ziem polskich loże podległe lożom berlińskimi, w których działali też polscy masoni. Taką była
+"Złoty lichtarz" założona 1797 r. która po pewnym czasie rozdzieliła się na polsko i niemieckojęzyczną. W 1805 padły słowa iż ten dzień "po dwunastoletniej przerwie, otwiera nanowo prace
 mularskie w języku polskim, pamiętną kartę
-w historyi towarzy-
-stwa Btanowić powinien. Przypominamy sobie iż
-w tem miejscu
-dzielne światla mularskiego promienie rozgrzewaly ozięble, cuciły
-uśpione umysly.... Zbieg okoliczności rozprzęgl ten szanowny to-
-warzystwa naszego związek, rozdzielil braci, i
-z tego pięknego
-i wynio.s-lego gmachu rozrzucone tylko zostawi! cegly"' l. Podnosi!
-dalej zaslugi mistrza ka
+w historyi towarzystwa stanowić powinien. Przypominamy sobie iż
+w tem miejscu dzielne światla mularskiego promienie rozgrzewaly ozięble, cuciły uśpione umysly.... Zbieg okoliczności rozprzęgl ten szanowny towarzystwa naszego związek, rozdzielil braci, i z tego pięknego i wyniosłego gmachu rozrzucone tylko zostawił cegły". Na tej podstawie powstała loża "Świątynia mądrości" na wschodzie Warszawy, pod młotkiem Piotra
+Reich, exjenerala wojsk polskich, członka niegdyś loży wileńskiej 'Dobry pasterz". Oprócz nowych braci, znaleźli się w niej niedobitki lóż w. Wschodu polskiego
+z czasów Stanisławowskich. 
 
 
+w 1807 "Bracia Polacy zjednoczeni" na wschodzie Warszawy, pod dependencyą w. Wschodu Francyi.
 
-."Świątynia mądrości" na wschodzie Warszawy, erygowana
-25 maja, instalowana 30 września 1805 f. pod młotkiem Piotra
-Reich, exjenerala wojsk polskich, czlonka niegdyś loży wileńskiej:
-.Dobry pasterz". Oprócz nowych braci, znaleźli się
-w niej niedo-
-bitki lóż w
-. Wschodu polskiego
-z czas6w Stanislaw
-a kr6J
+że z armią napoleońską masonia weszla po raz trzeci do Polski.iwigaly się też stare polskie loże, jak "Świątynia Izys" 1809 r.
+"Bogini Eleuzis"
+, "Tarcza północna"
+w Warszawie, "Przesąd zwyciężony"
+w Krakowie; w roku 1810 liczono 16ż przeszło 20, kt6re
+wszelako dependowaly od w. Lóż zagranicznych.
 
 
+Jakoż d. 26 lutego 1810 f. starsi zukonu zawiązują wielką
+lożę kapitulną 7) Gwiazda wschodnia'" kt6ra nroozystą odezwą za-
+prasza symboliczne loże do lączności i związku.
 22 marca
 1810 roku ukonstytuował się Wschód Narodowy
 
+Niebawem d. 22 marca ukonstytuował się w. W ch6d naro-
+dowy pod prezydencyą namiestnika w. mistrza, najslawniejszego
+brata Ludwika Gutakowskiego, prezesa rady księstwa, i na dniu
+1 maja 1810 r. wydal odezwę do 16ż polskich: "Xieszczęścia kt6re
+kraj polski dotknęły trzymając go pod obcem jarzmem przez lat
+14, przerwaly r6wnież prace w. Wschodu narodowego, warstaty
+wolnomularskie przykrytemi
+a bracia rozpr6szeni zostali, aż do
+owej szczęśliwej chwili,
+w której Napoleon wielki, wr6ciwszy nam
+ojczyznę, nar6d do praw,
+a zakon do prac swoich przywr6cil.
 
 
+Sześć l6ż przystąpiIo do w. Wschodu polskiego: "Gwiazda
+wschodnia, jako loża.matka, Eleuzis, Izys, Tarcza północna, Polacy
+zjednoczeni, Przesąd zwyciężony", kt6re. przez swoich pełnomocni-
+k6w wybraly na d. 21 czerwca w. mistrzem Ludwika Gutakowskiego.
+VV kilka tygodni po sweID ogIoszeniu, w. Wsch6d narodowy
+pomyślal
+o wskrzeszeniu loży adopcyjnej. Żyly jeszcze "wspaniale
+i doskonale siostry" Masonki
+z czas6w stanislawowskich, jak: jene-
+rałowa kzna Czartoryska, kżna Radziwillowa
+z Nieborowa, Sewe.
+rynowa
+i Stanislawowa Potockie, Soltykowa, Berneau, Chandouar
+i inne. Te, idąc za przykładem "najdawniejszych" braci wskrzesiły
+tymczasową lozę adopcyjną i zglosily się do w. Wschodu narodo-
+wego z submisyą. s. 155
 
+
+Kraków 1812 mistrzem Soter Daro-
+wski, posiedzeń, 43, przyjęto nowych 21, afiliowano 2; puszka ubo-
+gich 1200 zlp. Na wniosek br. Antoniego Stadnickiego, rozdawal
+zupę rumfordzką ubogim podczas twardej zimy br4t Wasserrab
+z fundusz6w loży.
+
+Tak więc warszawskie towarzystwo muzyczno-kościelne po-
+wstalo z inicyatywy brata ?lasona i za masońskie pieniądze, dzie-
+lem bylo loży,
+a mialo na celu naukę i chwalę własną. przypad?
+kowo wyniknie
+z tego korzyść także religijna. Co
+w Warszawie,
+dzialo się w innych miastach Europy i dzieje podziśdzień. ?ietylko
+artystyczne, ale i gimnastyczne i ?trzt:leckie i t. p. towarzystwa pod
+egidą masonii powstały i pracują, i są szk6lką drzewek dla ogrodu loży.
 
 
 ## Przypisy
